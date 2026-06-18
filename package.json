@@ -1,0 +1,27 @@
+{
+  "name": "tcc-acessibilidade-wick-a11y",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "set ELECTRON_RUN_AS_NODE=& cypress open",
+    "cy:run": "set ELECTRON_RUN_AS_NODE=& cypress run --browser chrome",
+    "cy:run:01": "set ELECTRON_RUN_AS_NODE=& cypress run --spec cypress/e2e/01-pagina-inicial.cy.js --browser chrome"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eliatos74/tcc-acessibilidade-wick-a11y.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eliatos74/tcc-acessibilidade-wick-a11y/issues"
+  },
+  "homepage": "https://github.com/eliatos74/tcc-acessibilidade-wick-a11y#readme",
+  "devDependencies": {
+    "cypress": "^15.17.0",
+    "wick-a11y": "^3.0.1"
+  }
+}
